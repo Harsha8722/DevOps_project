@@ -1,0 +1,25 @@
+stages:
+  - build
+  - test
+  - deploy
+
+# Build Stage
+build:
+  stage: build
+  script:
+    - docker build -t devopsapp .
+
+# Test Stage
+test:
+  stage: test
+  script:
+    - pytest app/test_app.py
+
+# Deploy Stage
+deploy:
+  stage: deploy
+  script:
+    - python scripts/deploy.py
+  only:
+    - main
+

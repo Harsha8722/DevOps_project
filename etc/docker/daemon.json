@@ -1,0 +1,9 @@
+{
+  "proxies": {
+    "default": {
+      "httpProxy": "http://yourproxy:port",
+      "httpsProxy": "https://yourproxy:port",
+      "noProxy": "localhost,127.0.0.1"
+    }
+  }
+}
